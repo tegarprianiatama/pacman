@@ -1,0 +1,5 @@
+numpy
+torch
+# gymnasium[atari]  -- add later if you want the Atari environment
+# ale-py            -- companion for gymnasium[atari]
+# pygame            -- skipped: no Python 3.15 support yet
